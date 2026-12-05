@@ -1,0 +1,2 @@
+# No third-party packages are required to run Touch Mouse Py.
+# requirements-dev.txt contains the optional PyInstaller build dependency only.

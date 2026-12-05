@@ -1,5 +1,9 @@
 [read ai generated README.MD (not safe)](https://github.com/admin-ll55/touchmousepy/blob/main/READAI.md)
 
+# read about how ai did it
+
+[ai chat link](https://www.doubao.com/thread/xdTpGdwUKCyUfaYSQ)
+
 # touchmousepy
 AI recreation of touchmousetools.com and mvidaldev/MouseTool written in Python
 

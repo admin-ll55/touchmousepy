@@ -1,3 +1,5 @@
+[read ai generated README.MD (not safe)](https://github.com/admin-ll55/touchmousepy/blob/main/READAI.md)
+
 # touchmousepy
 AI recreation of touchmousetools.com and mvidaldev/MouseTool written in Python
 
